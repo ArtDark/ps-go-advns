@@ -1,0 +1,47 @@
+# Go binary files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go object files
+*.o
+*.a
+*.out
+
+# Go test files
+*.test
+
+# Go build output
+__debug_bin
+
+# Go build directories
+bin/
+pkg/
+src/
+
+# Go module dependencies
+# Usually not included in repository when using Go modules
+vendor/
+
+# IDE configuration files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Log and temporary files
+*.log
+*.tmp
+.DS_Store
+
+# Environment variables and local configs
+.env
+.env.local
+
+# Auto-generated documentation files
+docs/_build/
+
+
+.codeassistantmodes
